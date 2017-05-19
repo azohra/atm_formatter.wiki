@@ -21,11 +21,13 @@ end
 ```
 
 #### Options
-`update_existing_tests:` - will update update all existing tests when set to tru.
+By default all of the options are set to false/nil.
+
+`update_existing_tests:` - will update update all existing tests when set to true.
 
 `test_owner:` - sets owner for a test case. Test owner will be set to unassigned if the key not provided.
 
-`custom_labels:` - provides ability to set custom lable for a test case. Multiple lables can be specified(ex. custom_labels: ['automated','smoke']). 
+`custom_labels:` - provides ability to set custom lable for a test case. Multiple lables can be specified(ex. `custom_labels: ['automated','smoke']`). 
 
 ### Setup Rake Task
 Add this require to the Rakefile
