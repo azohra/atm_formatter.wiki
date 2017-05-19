@@ -16,7 +16,9 @@ TMJFormatter.configure do |c|
   c.environment = "".upcase
   c.username    = 'Test'
   c.password    = 'Test'
-  c.create_test_formatter_options = { update_existing_tests: true, test_owner: 'Test', custom_labels: ['automated'] }
+  c.create_test_formatter_options = { update_existing_tests: true, 
+                                      test_owner: 'Test', 
+                                      custom_labels: ['automated'] }
 end
 ```
 
