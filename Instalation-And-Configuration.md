@@ -19,6 +19,7 @@ Or install it yourself as:
 #### Configuration
 
 Add result/output formatter, options and adapter in spec_helper
+```ruby
 TMJFormatter.configure do |c|
   c.base_url    = 'https://localhost'
   c.auth_type   = :basic
@@ -30,3 +31,4 @@ TMJFormatter.configure do |c|
   c.result_formatter_options      = { run_only_found_tests: false, post_results: false }
   c.create_test_formatter_options = { update_existing_tests: true, test_owner: 'Test', custom_labels: ['automated'] }
 end
+```
