@@ -1,1 +1,57 @@
-# TODO
+## Intro
+`tmj_create_test_formatter` provides ability to post locally created specs to
+Test Managment For JIRA.
+
+## Configuration
+### Setup Formatter
+NOTE: Do not run with `tmj_result_formatter`.
+
+Add configuration block to spec_helper
+```ruby
+TMJFormatter.configure do |c|
+  c.base_url    = 'https://localhost'
+  c.auth_type   = :basic
+  c.project_id  = 'CC'
+  c.test_run_id = 'CC-R180'
+  c.environment = "".upcase
+  c.username    = 'Test'
+  c.password    = 'Test'
+  c.create_test_formatter_options = { update_existing_tests: true, test_owner: 'Test', custom_labels: ['automated'] }
+end
+```
+
+#### Options
+`update_existing_tests:` - will update update all existing tests when set to tru.
+
+`test_owner:` - sets owner for a test case. Test owner will be set to unassigned if the key not provided.
+
+`custom_labels:` - provides ability to set custom lable for a test case. Multiple lables can be specified(ex. custom_labels: ['automated','smoke']). 
+
+### Setup Rake Task
+Add this require to the Rakefile
+```ruby
+require_relative 'lib/tmj_formatter/tasks/test_manipulation_tasks'
+```
+#### Tasks
+`bundle exec rake tmj:create[path]` - Create test cases on Test Managment For JIRA
+
+ TODO: `bundle exec rake tmj:create[path]` - Update test cases on Test Managment For JIRA
+
+ ## Example Spec
+ ```ruby
+ require "spec_helper"
+
+PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field on Test Manafment For JURA
+
+describe 'Some Feature' do
+  it 'Test Example From Local', precondition: PRECONDITION, test_id: '' do |e|
+    e.step 'Do something' do
+    # Some code
+    end
+
+    e.step 'Do something else' do
+    # Some code
+    end
+  end
+
+ ```
