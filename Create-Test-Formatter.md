@@ -39,7 +39,7 @@ NOTE: The tasks will run with dry run.
 
 `bundle exec rake tmj:create[path]` - Create test cases on Test Managment For JIRA
 
- TODO: `bundle exec rake tmj:create[path]` - Update test cases on Test Managment For JIRA
+ TODO: `bundle exec rake tmj:update[path]` - Update test cases on Test Managment For JIRA
 
  ## Example Spec
  ```ruby
