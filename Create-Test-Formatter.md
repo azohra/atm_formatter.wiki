@@ -1,6 +1,6 @@
 ## Intro
 `tmj_create_test_formatter` provides ability to post locally created specs to
-Test Managment For JIRA.
+Test Management For JIRA.
 
 ## Configuration
 ### Setup Formatter
@@ -27,7 +27,7 @@ By default all of the options are set to false/nil.
 
 `test_owner:` - sets owner for a test case. Test owner will be set to unassigned if the key not provided.
 
-`custom_labels:` - provides ability to set custom lable for a test case. Multiple lables can be specified(ex. `custom_labels: ['automated','smoke']`). 
+`custom_labels:` - provides ability to set custom label for a test case. Multiple labels can be specified(ex. `custom_labels: ['automated','smoke']`). 
 
 ### Setup Rake Task
 Add this require to the Rakefile
@@ -37,9 +37,9 @@ require_relative 'lib/tmj_formatter/tasks/test_manipulation_tasks'
 #### Tasks
 NOTE: The tasks will run with dry run.
 
-`bundle exec rake tmj:create[path]` - Create test cases on Test Managment For JIRA
+`bundle exec rake tmj:create[path]` - Create test cases on Test Management For JIRA
 
- TODO: `bundle exec rake tmj:update[path]` - Update test cases on Test Managment For JIRA
+ TODO: `bundle exec rake tmj:update[path]` - Update test cases on Test Management For JIRA
 
  ## Example Spec
  ```ruby
