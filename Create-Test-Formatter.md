@@ -33,6 +33,8 @@ Add this require to the Rakefile
 require_relative 'lib/tmj_formatter/tasks/test_manipulation_tasks'
 ```
 #### Tasks
+NOTE: The tasks will run with dry run.
+
 `bundle exec rake tmj:create[path]` - Create test cases on Test Managment For JIRA
 
  TODO: `bundle exec rake tmj:create[path]` - Update test cases on Test Managment For JIRA
