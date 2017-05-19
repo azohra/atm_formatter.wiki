@@ -41,7 +41,7 @@ require_relative 'lib/tmj_formatter/tasks/test_manipulation_tasks'
  ```ruby
  require "spec_helper"
 
-PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field on Test Manafment For JURA
+PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field
 
 describe 'Some Feature' do
   it 'Test Example From Local', precondition: PRECONDITION, test_id: '' do |e|
