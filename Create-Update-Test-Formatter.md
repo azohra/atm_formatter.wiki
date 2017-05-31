@@ -55,7 +55,7 @@ PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition fiel
 OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
 
 describe 'Some Feature' do
-  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web'test_id: '' do |e|
+  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web', test_id: '' do |e|
     e.step 'Do something' do
     # Some code
     end
@@ -75,7 +75,7 @@ PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition fiel
 OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
 
 describe 'Some Feature' do
-  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web'test_id: '' do |e|
+  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web', test_id: '' do |e|
     # Some code
   end
 
