@@ -41,16 +41,21 @@ NOTE: The tasks will run with dry run.
 
 `bundle exec rake tmj:create[path]` - Create test cases on Test Management For JIRA
 
- TODO: `bundle exec rake tmj:update[path]` - Update test cases on Test Management For JIRA
+`bundle exec rake tmj:create_with_steps[path]` - Create test cases with steps on Test Managment For JIRA
 
- ## Example Spec
+`bundle exec rake tmj:update[path]` - Update test cases on Test Management For JIRA
+
+`bundle exec rake tmj:update_with_steps[path]` - Update test cases with steps on Test Managment For JIRA
+
+ ## Example Spec With Steps
  ```ruby
  require "spec_helper"
 
 PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field
+OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
 
 describe 'Some Feature' do
-  it 'Test Example From Local', precondition: PRECONDITION, test_id: '' do |e|
+  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web'test_id: '' do |e|
     e.step 'Do something' do
     # Some code
     end
@@ -60,6 +65,22 @@ describe 'Some Feature' do
     end
   end
 
+```
+
+## Example Spec Without Steps
+ ```ruby
+ require "spec_helper"
+
+PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field
+OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
+
+describe 'Some Feature' do
+  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web'test_id: '' do |e|
+    # Some code
+  end
+
  ```
+
+
 
 
