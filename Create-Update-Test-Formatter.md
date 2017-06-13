@@ -34,7 +34,7 @@ By default all of the options are set to false/nil.
 ### Setup Rake Task
 Add this require to the Rakefile
 ```ruby
-require_relative 'tmj_formatter/tasks/test_manipulation_tasks'
+require 'tmj_formatter/tasks/test_manipulation_tasks'
 ```
 #### Tasks
 NOTE: The tasks will run with dry run.
