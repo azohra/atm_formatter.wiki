@@ -14,7 +14,7 @@ TMJFormatter.configure do |c|
   c.environment = "".upcase
   c.username    = 'Test'
   c.password    = 'Test'
-  c.result_formatter_options      = { run_only_found_tests: false }
+  c.result_formatter_options = { run_only_found_tests: false }
 end
 ```
 
