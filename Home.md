@@ -1,3 +1,3 @@
-Welcome to the tmj_formatter wiki!
+Welcome to the atm_formatter wiki!
 
-Collection of useful rspec formatters for working with Test Management For JIRA.
+Collection of useful rspec formatters for working with Adaptavist Test Management.
