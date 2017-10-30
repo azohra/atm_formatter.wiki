@@ -3,7 +3,7 @@
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'tmj_formatter'
+gem 'atm_formatter'
 ```
 
 And then execute:
@@ -12,7 +12,7 @@ And then execute:
 
 Or install it yourself as:
 
-    $ gem install tmj_formatter
+    $ gem install atm_formatter
 
 ## Usage
 
@@ -20,7 +20,7 @@ Or install it yourself as:
 
 Add result/output formatter, options and adapter in spec_helper
 ```ruby
-TMJFormatter.configure do |c|
+ATMFormatter.configure do |c|
   c.base_url    = 'https://localhost'
   c.auth_type   = :basic
   c.project_id  = 'CC'
