@@ -1,14 +1,14 @@
 ## Intro
-`tmj_create_test_formatter` provides ability to post locally created specs to
+`atm_create_test_formatter` provides ability to post locally created specs to
 Test Management For JIRA.
 
 ## Configuration
 ### Setup Formatter
-NOTE: Do not run with `tmj_result_formatter`.
+NOTE: Do not run with `atm_result_formatter`.
 
 Add configuration block to spec_helper
 ```ruby
-TMJFormatter.configure do |c|
+ATMFormatter.configure do |c|
   c.base_url    = 'https://localhost'
   c.auth_type   = :basic
   c.project_id  = 'CC'
@@ -34,48 +34,24 @@ By default all of the options are set to false/nil.
 ### Setup Rake Task
 Add this require to the Rakefile
 ```ruby
-require 'tmj_formatter/tasks/test_manipulation_tasks'
+require 'atm_formatter/tasks/test_manipulation_tasks'
 ```
 #### Tasks
 NOTE: The tasks will run with dry run.
 
-`bundle exec rake tmj:create[path]` - Create test cases on Test Management For JIRA
+`bundle exec rake atm:create[path]` - Create test cases
 
-`bundle exec rake tmj:create_with_steps[path]` - Create test cases with steps on Test Managment For JIRA
+`bundle exec rake atm:update[path]` - Update test cases
 
-`bundle exec rake tmj:update[path]` - Update test cases on Test Management For JIRA
-
-`bundle exec rake tmj:update_with_steps[path]` - Update test cases with steps on Test Managment For JIRA
-
- ## Example Spec With Steps
+## Example Spec
  ```ruby
  require "spec_helper"
 
 PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field
 OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
 
-describe 'Some Feature' do
-  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web', test_id: '' do |e|
-    e.step 'Do something' do
-    # Some code
-    end
-
-    e.step 'Do something else' do
-    # Some code
-    end
-  end
-
-```
-
-## Example Spec Without Steps
- ```ruby
- require "spec_helper"
-
-PRECONDITION = 'PROVIDE SOME DATA HERE' # Will set text in the precondition field
-OBJECTIVE    = 'JUST A TEST' # Will set text in the objective field
-
-describe 'Some Feature' do
-  it 'Test Example From Local', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web', test_id: '' do |e|
+describe 'Some Feature |', precondition: PRECONDITION, objective: OBJECTIVE, folder: '/Web', status: 'Approved' do
+  it 'Test Example From Local', test_id: '' do
     # Some code
   end
 
